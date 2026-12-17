@@ -1,119 +1,145 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>cacticrown</title>
-        <meta name="description" content="cacticrown's personal website" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-        <link rel="stylesheet" href="style.css" />
-    </head>
-    <body>
-        <div class="layout">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cacticrown</title>
+    <meta name="description" content="cacticrown's personal website. Game developer from Austria." />
+    <link rel="icon" href="images/logos/cacticrown.png" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="shell">
 
-            <header class="sidebar">
-                <div class="sidebar-inner">
-                    <a href="index.html" class="name">cacticrown<span>game developer</span></a>
-                    <p class="role">Self-taught programmer building games and tools.</p>
+        <aside class="sidebar">
+            <div class="sidebar-inner">
+                <a class="brand" href="#home" aria-label="cacticrown"><img src="images/logos/cacticrown.png" alt="" /></a>
+                <nav class="nav" id="nav" aria-label="Sections">
+                    <a href="#home">Home</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#games">Games</a>
+                    <a href="#blog">Blog</a>
+                    <a href="#art">Pixel art</a>
+                </nav>
+            </div>
+        </aside>
 
-                    <nav aria-label="Sections" class="section-nav">
-                        <a href="#skills">Skills</a>
-                        <a href="#projects">Projects</a>
-                        <a href="#games">Game jams</a>
-                        <a href="#art">Pixel art</a>
-                    </nav>
+        <main class="content">
 
-                    <ul class="contact">
-                        <li><a href="https://github.com/cacticrown" target="_blank" rel="noopener">GitHub</a></li>
-                        <li><a href="https://cacticrown.itch.io" target="_blank" rel="noopener">Itch.io</a></li>
-                        <li><a href="https://bsky.app/profile/cacticrown.bsky.social" target="_blank" rel="noopener">Bluesky</a></li>
-                        <li><a href="https://discord.com/invite/xpw6Qpx7ZB" target="_blank" rel="noopener">Discord</a></li>
+            <section id="home">
+                <h1>cacticrown</h1>
+                <p>
+                    I'm a 16 year old developer based in Austria. I mainly make games and game development tools.
+                </p>
+
+                <div class="hero-row">
+                    <img class="avatar" src="images/logos/cacticrown.png" alt="cacticrown logo" width="100" height="100" />
+                    <ul class="socials">
+                        <li><a class="pill" href="https://github.com/cacticrown" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+                        <li><a class="pill" href="https://cacticrown.itch.io" target="_blank" rel="noopener">Itch.io <span aria-hidden="true">↗</span></a></li>
+                        <li><a class="pill" href="https://bsky.app/profile/cacticrown.bsky.social" target="_blank" rel="noopener">Bluesky <span aria-hidden="true">↗</span></a></li>
+                        <li><a class="pill" href="https://discord.com/invite/xpw6Qpx7ZB" target="_blank" rel="noopener">Discord <span aria-hidden="true">↗</span></a></li>
                     </ul>
                 </div>
-            </header>
+            </section>
 
-            <main class="main">
+            <section id="skills">
+                <h2>Skills</h2>
+                <dl class="skills">
+                    <div><dt>Languages</dt><dd>C#, Zig, Lua, GDScript, HTML, CSS</dd></div>
+                    <div><dt>Engines/Frameworks</dt><dd>Godot, MonoGame, Raylib, SDL3</dd></div>
+                    <div><dt>Software</dt><dd>Aseprite, LDtk</dd></div>
+                </dl>
+            </section>
 
-                <section id="about">
-                    <h2>About</h2>
-                    <p class="lead">
-                        I'm a 16 year old developer based in Austria. I mainly make games and game development tools. 
-                    </p>
-                </section>
+            <section id="projects">
+                <h2>Projects</h2>
+                <ul class="grid">
+                    <li>
+                        <a class="card" href="https://github.com/cacticrown/crownlet" target="_blank" rel="noopener">
+                            <div class="card-media placeholder" aria-hidden="true">crownlet</div>
+                            <div class="card-body">
+                                <h3>crownlet</h3>
+                                <span class="card-tech">Zig, SDL3</span>
+                                <p class="card-desc">A dead simple video game library written in Zig.</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="card" href="https://github.com/cacticrown/tint" target="_blank" rel="noopener">
+                            <div class="card-media">
+                                <img src="projects/tint/tint.png" alt="Screenshot of the Tint pixel art editor" loading="lazy" />
+                            </div>
+                            <div class="card-body">
+                                <h3>Tint</h3>
+                                <span class="card-tech">C#, Raylib</span>
+                                <p class="card-desc">A pixel art editor.</p>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </section>
 
-                <section id="skills">
-                    <h2>Skills</h2>
-                    <dl class="skills">
-                        <div>
-                            <dt>Languages</dt>
-                            <dd>C#, Zig, Lua, GDScript, HTML, CSS</dd>
-                        </div>
-                        <div>
-                            <dt>Engines/Frameworks</dt>
-                            <dd>Godot, MonoGame, Raylib, SDL3</dd>
-                        </div>
-                        <div>
-                            <dt>Software</dt>
-                            <dd>Aseprite, LDtk</dd>
-                        </div>
-                    </dl>
-                </section>
+            <section id="games">
+                <h2>Games</h2>
+                <ul class="grid">
+                    <li>
+                        <a class="card" href="https://cacticrown.itch.io/the-lost-balloon" target="_blank" rel="noopener">
+                            <div class="card-media">
+                                <img src="projects/the-lost-balloon/logo.png" alt="Title art for The Lost Balloon" loading="lazy" />
+                            </div>
+                            <div class="card-body">
+                                <h3>The Lost Balloon</h3>
+                                <span class="card-tech">Godot, GDScript</span>
+                                <p class="card-desc">A 2D balloon game made in three days for Mini Jam 217, themed "Whimsy".</p>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </section>
 
-                <section id="projects">
-                    <h2>Projects</h2>
+            <section id="blog">
+                <div class="section-head">
+                    <h2>Blog</h2>
+                    <a class="link" href="blog.html">All posts</a>
+                </div>
+                <ul class="posts" id="latest-posts" aria-live="polite">
+                    <li class="empty">Loading posts…</li>
+                </ul>
+            </section>
 
-                    <article class="entry">
-                        <div class="entry-head">
-                            <h3><a href="https://github.com/cacticrown/crownlet" target="_blank" rel="noopener">crownlet</a></h3>
-                            <span class="tech">Zig, SDL3</span>
-                        </div>
-                        <p>A dead simple video game library written in zig</p>
-                    </article>
+            <section id="art">
+                <h2>Pixel art</h2>
+                <ul class="grid">
+                    <li>
+                        <figure class="card" style="margin:0">
+                            <div class="card-media square">
+                                <img class="pixelated" src="images/art/fish%20in%20space.png" alt="Pixel art of a fish floating in space" loading="lazy" />
+                            </div>
+                            <figcaption class="card-body"><h3>Fish in Space</h3></figcaption>
+                        </figure>
+                    </li>
+                    <li>
+                        <figure class="card" style="margin:0">
+                            <div class="card-media square">
+                                <img class="pixelated" src="images/art/cacticrown.png" alt="Pixel art avatar for cacticrown" loading="lazy" />
+                            </div>
+                            <figcaption class="card-body"><h3>cacticrown</h3></figcaption>
+                        </figure>
+                    </li>
+                </ul>
+            </section>
 
-                    <article class="entry">
-                        <div class="entry-head">
-                            <h3><a href="https://github.com/cacticrown/tint" target="_blank" rel="noopener">Tint</a></h3>
-                            <span class="tech">C#, Raylib</span>
-                        </div>
-                        <p>A pixel art editor</p>
-                        <img src="projects/tint/tint.png" alt="Screenshot of the Tint pixel art editor" class="shot" loading="lazy" />
-                    </article>
-                </section>
+            <footer class="footer">
+                This site's source can be found on
+                <a class="link" href="https://github.com/cacticrown/cacticrown.github.io" target="_blank" rel="noopener">GitHub</a>.
+            </footer>
+        </main>
+    </div>
 
-                <section id="games">
-                    <h2>Game jams</h2>
-
-                    <article class="entry">
-                        <div class="entry-head">
-                            <h3><a href="https://cacticrown.itch.io/the-lost-balloon" target="_blank" rel="noopener">The Lost Balloon</a></h3>
-                            <span class="tech">Godot, GDScript</span>
-                        </div>
-                        <p>A 2D balloon game made in three days for Mini Jam 217, themed "Whimsy"</p>
-                        <img src="projects/the-lost-balloon/logo.png" alt="Title art for The Lost Balloon" class="shot" loading="lazy" />
-                    </article>
-                </section>
-
-                <section id="art">
-                    <h2>Pixel art</h2>
-                    <ul class="art-grid">
-                        <li>
-                            <img src="images/art/fish in space.png" alt="Pixel art of a fish floating in space" class="pixel-art" loading="lazy" />
-                            <span>Fish in Space</span>
-                        </li>
-                        <li>
-                            <img src="images/art/cacticrown.png" alt="Pixel art avatar for cacticrown" class="pixel-art" loading="lazy" />
-                            <span>cacticrown</span>
-                        </li>
-                    </ul>
-                </section>
-
-                <footer>
-                    This site's source can be found on
-                    <a href="https://github.com/cacticrown/cacticrown.github.io" target="_blank">GitHub</a>.
-                </footer>
-            </main>
-        </div>
-    </body>
+    <script src="scripts/posts.js"></script>
+    <script src="scripts/nav.js"></script>
+    <script src="scripts/home.js"></script>
+</body>
 </html>
